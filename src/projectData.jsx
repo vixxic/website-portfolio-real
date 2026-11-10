@@ -6,6 +6,12 @@ export const projects = [
     link: "https://energize-analisis-energimu.vercel.app/",
   },
   {
+    title: "Tribiz Market Day e-commerce",
+    image: "/projects/tribiz-market-day-commerce.png",
+    desc: "Toko PO bazar market day",
+    link: "https://market-day-e-commerce.vercel.app/",
+  },
+  {
     title: "Book Collection Manager",
     image: "/projects/book-collection-manager.png",
     desc: "Mendokumentasikan semua yang kamu baca",
